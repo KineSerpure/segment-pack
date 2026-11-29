@@ -168,7 +168,19 @@
     },
     {
       "season": "Сезон 3",
-      "articles": [],
+      "articles": [
+        {
+          "title": "Звон бубенцов",
+          "date": "28 ноября 2026",
+          "text": "#! <side=center><color=224,57,62,100> ТЕХНИЧЕСКИЕ РАБОТЫ\n"
+        },
+        {
+          "title": "Открытие сезона",
+          "date": "26 ноября 2026",
+          "text": "[](<side=center>https://cdn.discordapp.com/attachments/1490739931222507651/1574441191435669554/image.png?ex=6b05a81f&is=6b04569f&hm=9f06d511de2c60406487b71f282fe02ff2896db87537c8b802d5abc705da2cf9&)\n#! <side=center><color=224,57,62,100> ТЕХНИЧЕСКИЕ РАБОТЫ\n",
+          "image": "https://cdn.discordapp.com/attachments/1490739931222507651/1574441191435669554/image.png?ex=6b05a81f&is=6b04569f&hm=9f06d511de2c60406487b71f282fe02ff2896db87537c8b802d5abc705da2cf9&"
+        }
+      ],
       "current": true
     }
   ]
