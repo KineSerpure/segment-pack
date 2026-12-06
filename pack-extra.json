@@ -580,13 +580,6 @@
       "sha1": "c27f98b4ac87d266db78822d5b8bb0828e1b296d",
       "size": 12472949,
       "added": "27 ноября 2026"
-    },
-    {
-      "path": "mods/one-hand-grab-1.8.0.jar",
-      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/one-hand-grab-1.8.0.jar",
-      "sha1": "464638cf1cb0230f6e0d9a18bd1204d76431e859",
-      "size": 209327,
-      "added": "6 декабря 2026"
     }
   ],
   "allowed": [
