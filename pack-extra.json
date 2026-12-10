@@ -589,13 +589,6 @@
       "added": "7 декабря 2026"
     },
     {
-      "path": "resourcepacks/rp-music-1.21.1.zip",
-      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/rp-music-1.21.1.zip",
-      "sha1": "7afc6b128a0798a589ab141c5458e4df0ab2b518",
-      "size": 63836493,
-      "added": "7 декабря 2026"
-    },
-    {
       "path": "mods/segment-org-0.3.2.jar",
       "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/segment-org-0.3.2.jar",
       "sha1": "a8993161ec0c52a66a8a575a6a10e06b6b88914d",
