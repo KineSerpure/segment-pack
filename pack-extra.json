@@ -615,6 +615,13 @@
       "sha1": "e244923652eb820f44b8de9dedb4cf37ad0aa2ed",
       "size": 9288024,
       "added": "10 декабря 2026"
+    },
+    {
+      "path": "mods/The-Illusioner-RP-1.21.1-1.7.2.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/the-illusioner-rp-1.21.1-1.7.2.jar",
+      "sha1": "1ce20a7a9a3bcc31877ceb1762adfa1325ff2b69",
+      "size": 9423387,
+      "added": "11 декабря 2026"
     }
   ],
   "allowed": [
