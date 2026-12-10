@@ -608,6 +608,13 @@
       "sha1": "5dd323acdbef336854997c7f19aacf1be58764f3",
       "size": 63855397,
       "added": "10 декабря 2026"
+    },
+    {
+      "path": "mods/the-illusioner-1.5.0-1.21.1.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/the-illusioner-1.5.0-1.21.1.jar",
+      "sha1": "e244923652eb820f44b8de9dedb4cf37ad0aa2ed",
+      "size": 9288024,
+      "added": "10 декабря 2026"
     }
   ],
   "allowed": [
