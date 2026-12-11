@@ -615,6 +615,13 @@
       "sha1": "1ce20a7a9a3bcc31877ceb1762adfa1325ff2b69",
       "size": 9423387,
       "added": "11 декабря 2026"
+    },
+    {
+      "path": "mods/segment-puppets-0.3.1.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/segment-puppets-0.3.1.jar",
+      "sha1": "b7a85a56ab245fe4c419132d9e94006279794036",
+      "size": 1595009,
+      "added": "12 декабря 2026"
     }
   ],
   "allowed": [
