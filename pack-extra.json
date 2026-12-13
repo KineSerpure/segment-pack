@@ -622,13 +622,6 @@
       "sha1": "d86605f150b21ef772fe91ac3d4ae43bbcbee7e0",
       "size": 1598237,
       "added": "12 декабря 2026"
-    },
-    {
-      "path": "mods/soulplate-1.6.3+1.21.1.jar",
-      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/soulplate-1.6.3-1.21.1.jar",
-      "sha1": "d0d0c5cf8d652783ae15d089f44ccea862822487",
-      "size": 4407419,
-      "added": "13 декабря 2026"
     }
   ],
   "allowed": [
