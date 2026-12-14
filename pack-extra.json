@@ -645,11 +645,11 @@
       "added": "14 декабря 2026"
     },
     {
-      "path": "mods/segment-atmosphere-3.0.0-beta.9.jar",
-      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/segment-atmosphere-3.0.0-beta.9.jar",
-      "sha1": "89505ca7150333f2ba2e8caba0276995407ba4b6",
-      "size": 753840,
-      "added": "14 декабря 2026"
+      "path": "mods/segment-atmosphere-3.0.0-beta.11.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/segment-atmosphere-3.0.0-beta.11.jar",
+      "sha1": "e855fb443001d0830b180a0ac1a8432a48f2efd7",
+      "size": 382893,
+      "added": "15 декабря 2026"
     }
   ],
   "allowed": [
