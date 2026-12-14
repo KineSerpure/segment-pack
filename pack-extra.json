@@ -622,6 +622,34 @@
       "sha1": "d86605f150b21ef772fe91ac3d4ae43bbcbee7e0",
       "size": 1598237,
       "added": "12 декабря 2026"
+    },
+    {
+      "path": "mods/ymvilc-v1.9.1-fabric-1.21.1.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/ymvilc-v1.9.1-fabric-1.21.1.jar",
+      "sha1": "619b805d0ec2df324f25d596f6636d0cb10322a8",
+      "size": 132499,
+      "added": "14 декабря 2026"
+    },
+    {
+      "path": "mods/ymducttape-v0.3.0-fabric-1.21.1.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/ymducttape-v0.3.0-fabric-1.21.1.jar",
+      "sha1": "82a9d3c3b88631f8f755efd13096866263db3f90",
+      "size": 339861,
+      "added": "14 декабря 2026"
+    },
+    {
+      "path": "mods/veil-fabric-1.21.1-4.5.2.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/veil-fabric-1.21.1-4.5.2.jar",
+      "sha1": "079ba23fdd5e077ac20581612878a5d9a43ff2f7",
+      "size": 3435939,
+      "added": "14 декабря 2026"
+    },
+    {
+      "path": "mods/segment-atmosphere-3.0.0-beta.9.jar",
+      "url": "https://github.com/KineSerpure/segment-pack/releases/download/pack-files/segment-atmosphere-3.0.0-beta.9.jar",
+      "sha1": "89505ca7150333f2ba2e8caba0276995407ba4b6",
+      "size": 753840,
+      "added": "14 декабря 2026"
     }
   ],
   "allowed": [
